@@ -1,0 +1,81 @@
+import { Mail, Heart, Code2 } from 'lucide-react';
+
+const Footer = () => {
+  return (
+    <footer id="contact" className="border-t border-border bg-surface/50 pt-16 pb-8">
+      <div className="container mx-auto px-6 lg:px-12">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+          
+          {/* Brand & Intro */}
+          <div className="lg:col-span-2 space-y-6">
+            <a href="#home" className="flex items-center gap-2 w-fit group">
+              <div className="bg-primary/20 p-2 rounded-lg text-primary group-hover:bg-primary group-hover:text-white transition-colors duration-300">
+                <Code2 size={24} />
+              </div>
+              <span className="font-heading font-bold text-xl tracking-wide text-white">
+                Dinuth<span className="text-primary">.</span>
+              </span>
+            </a>
+            <p className="text-text-muted max-w-sm">
+              Building modern digital experiences. Open for opportunities, collaborations, and tech discussions.
+            </p>
+            <div className="flex gap-4">
+              <a href="https://github.com" target="_blank" rel="noreferrer" className="w-10 h-10 rounded-full bg-surface border border-border flex items-center justify-center text-text-muted hover:text-white hover:border-primary transition-all hover:scale-110">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+              </a>
+              <a href="https://www.linkedin.com/in/dinuth-rashmika/" target="_blank" rel="noreferrer" className="w-10 h-10 rounded-full bg-surface border border-border flex items-center justify-center text-text-muted hover:text-white hover:border-primary transition-all hover:scale-110">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+              </a>
+              <a href="mailto:contact@example.com" className="w-10 h-10 rounded-full bg-surface border border-border flex items-center justify-center text-text-muted hover:text-white hover:border-primary transition-all hover:scale-110">
+                <Mail size={20} />
+              </a>
+            </div>
+          </div>
+
+          {/* Quick Links */}
+          <div>
+            <h4 className="font-bold text-white mb-6 font-heading">Quick Links</h4>
+            <ul className="space-y-3">
+              <li><a href="#home" className="text-text-muted hover:text-primary transition-colors">Home</a></li>
+              <li><a href="#about" className="text-text-muted hover:text-primary transition-colors">About</a></li>
+              <li><a href="#journal" className="text-text-muted hover:text-primary transition-colors">Journal</a></li>
+              <li><a href="#career" className="text-text-muted hover:text-primary transition-colors">Career Plan</a></li>
+            </ul>
+          </div>
+
+          {/* Contact Info */}
+          <div>
+            <h4 className="font-bold text-white mb-6 font-heading">Contact</h4>
+            <ul className="space-y-4">
+              <li>
+                <a href="mailto:dinuthrashmika@example.com" className="flex items-center gap-3 text-text-muted hover:text-white transition-colors group">
+                  <div className="p-2 rounded bg-surface group-hover:bg-primary/20"><Mail size={16} className="group-hover:text-primary" /></div>
+                  dinuthrashmika@example.com
+                </a>
+              </li>
+              <li>
+                <a href="https://linkedin.com/in/dinuth-rashmika" target="_blank" rel="noreferrer" className="flex items-center gap-3 text-text-muted hover:text-white transition-colors group">
+                  <div className="p-2 rounded bg-surface group-hover:bg-primary/20">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="group-hover:text-primary"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                  </div>
+                  LinkedIn Profile
+                </a>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+
+        {/* Copyright */}
+        <div className="pt-8 border-t border-border flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-text-muted">
+          <p>© {new Date().getFullYear()} Dinuth Rashmika. All rights reserved.</p>
+          <p className="flex items-center gap-1.5">
+            Crafted with <Heart size={14} className="text-red-500 fill-red-500" /> and React
+          </p>
+        </div>
+      </div>
+    </footer>
+  );
+};
+
+export default Footer;
